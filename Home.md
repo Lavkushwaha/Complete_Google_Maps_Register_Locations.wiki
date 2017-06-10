@@ -1,0 +1,1 @@
+Welcome to the Complete_Google_Maps_Register_Locations wiki!
